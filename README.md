@@ -1,5 +1,5 @@
 # 💫 About Me:
-Decided to do reports on malware. Accept all submissions of malware esp from phising<br>Send it on mallse7@proton.me (preferably  zipped with `infected`)<br><br>Current Undergraduate at Brawijaya University
+Decided to do reports on malware. Accept all submissions of malware esp from phising<br>Send it to mallse7@proton.me (preferably  zipped with `infected`)<br><br>Current Undergraduate at Brawijaya University
 
 
 ## 🌐 Socials:

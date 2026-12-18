@@ -1,5 +1,5 @@
 # 💫 About Me:
-Decided to do reports on goops. Accept all submissions of goops esp phising goops<br>Current Undergraduate at Brawijaya University
+Decided to do reports on malware. Accept all submissions of malware esp from phising<br>Send it on mallse7@proton.me<br><br>Current Undergraduate at Brawijaya University
 
 
 ## 🌐 Socials:
